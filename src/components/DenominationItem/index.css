@@ -1,0 +1,15 @@
+/* Write your CSS here */
+.button {
+  height: 40px;
+  width: 140px;
+  font-size: 14px;
+  background-color: #382f5a;
+  border: 2px solid #c4c4c4;
+  border-radius: 8px;
+  color: #c4c4c4;
+  margin-right: 10px;
+}
+
+.list-content {
+  list-style-type: none;
+}
